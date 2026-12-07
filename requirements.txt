@@ -1,0 +1,5 @@
+google-cloud-bigquery
+pydata-google-auth
+pandas
+db-dtypes
+tabulate

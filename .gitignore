@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials and local config (never commit)
+.env
+*.json.key
+client_secret*.json
+credentials*.json
+service-account*.json
+
+# Raw or large local exports
+data/raw/
+*.parquet
+*.zip
+*.7z
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
