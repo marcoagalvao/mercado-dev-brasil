@@ -105,8 +105,10 @@ Hires, separations and net balance, core devs, Brasil:
 Remote developers living in PB but hired by SP companies are counted in SP, and PJ contracts are absent.
 The regional gap measures where companies hire and what they pay locally, not what every developer in the region earns.
 
-**Dashboard:** built in Looker Studio from `data/` following [`docs/dashboard-looker-studio.md`](docs/dashboard-looker-studio.md).
-_Link: to be added after publishing._
+**Dashboard:** built in Looker Studio (now Data Studio) from the two CSVs in `data/`, with two pages:
+*Salários* (median hiring salary by place and by CBO) and *Contratações* (map, monthly hires and separations,
+net balance by year, hires by state). Details in [`docs/dashboard-looker-studio.md`](docs/dashboard-looker-studio.md).
+_The report is private for now. Link: to be added after sharing._
 
 ## 6. Act
 

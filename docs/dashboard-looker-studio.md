@@ -1,5 +1,39 @@
 # Painel no Looker Studio — passo a passo
 
+## Status (2026-12-07)
+
+O painel já existe, privado, na conta do Marco:
+"Mercado de trabalho dev no Brasil (Novo CAGED 2020-2026)",
+https://datastudio.google.com/reporting/4ba90608-4f82-4325-b019-a18124387e0e
+(só abre para quem tem acesso; nada foi compartilhado).
+
+O que foi montado (mais simples que o roteiro abaixo, em duas páginas):
+
+- **Salários** (fonte `dev_salario_anual`)
+  - Linha do salário mediano por ano para SP, Sudeste, Brasil, Nordeste e PB (filtro: grupo core).
+  - Tabela dinâmica com mapa de calor: ano × local.
+  - Colunas 212405 × 317110 por ano (filtro: local = Brasil).
+  - Caixa de texto com os achados e as ressalvas.
+- **Contratações** (fonte `dev_mov_mensal_uf`, filtro `core (212405 + 317110)` em cada gráfico, por regex `212405|317110`)
+  - Mapa de admissões por UF (`uf_geo`, zoom no Brasil).
+  - Série mensal de admissões e desligamentos (`data` em "Ano e mês").
+  - Colunas de saldo por ano.
+  - Tabela por UF: admissões, % das admissões (porcentagem do total) e saldo.
+  - Caixa de texto com os achados e as ressalvas. Página com 1200 × 1150 px.
+
+Diferenças em relação ao roteiro:
+
+- O campo `data` usa `PARSE_DATE("%Y%m%d", CAST(ano * 10000 + mes * 100 + 1 AS TEXT))`.
+  `DATE(ano, mes, 1)` dava "Tipo de argumento inválido".
+- Mapa e tabela por UF somam jan/2020 a abr/2026. Por isso SP aparece com 51,25%,
+  e não com os 51,4% de 2020–2025 do README.
+- Os números conferidos com os CSVs foram:
+  - SP 354.469 admissões e saldo de 68.411;
+  - o saldo por ano;
+  - as medianas de 2025.
+
+Para publicar: **Compartilhar > Gerenciar acesso**. A decisão é do Marco.
+
 O painel usa os dois CSVs de `data/`. Assim ele não depende das tabelas do Sandbox, que expiram em 60 dias.
 
 ## 1. Fontes de dados
