@@ -121,7 +121,7 @@ _Link: to be added after publishing._
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python -m pip install google-cloud-bigquery pydata-google-auth pandas db-dtypes tabulate
+.\.venv\Scripts\python -m pip install -r requirements.txt
 $env:GCP_PROJECT = "your-sandbox-project-id"
 .\.venv\Scripts\python scripts/run_query.py sql/03_extract_monthly_uf.sql --out data/dev_mov_mensal_uf.csv
 .\.venv\Scripts\python scripts/run_query.py sql/04_salary_annual.sql --out data/dev_salario_anual.csv
