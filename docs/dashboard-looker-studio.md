@@ -31,8 +31,7 @@ Expandir", então os gráficos ocupam a largura toda e nenhuma tabela fica corta
 
 Conferido no modo de leitura em tela de 1920 px: nenhuma tabela ou texto cortado, valores iguais aos do
 README (cartões, tabela dinâmica, SP 354.469 / 51,25% / saldo 68.411).
-**Não conferido:** visualização no celular. A janela do Chrome não redimensionou e a incorporação
-(iframe) está desativada no relatório. Vale abrir o link no celular antes de divulgar.
+**Celular (07/12/2026):** o Marco abriu o link público no celular e o painel apareceu certo.
 
 **Acesso público (07/12/2026):** o Marco compartilhou o relatório como público e abriu o link fora da
 conta (aba anônima ou celular): os gráficos carregaram. No navegador embutido do Claude, sem login, os
