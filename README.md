@@ -2,7 +2,7 @@
 
 ![BigQuery](https://img.shields.io/badge/BigQuery-SQL-4285F4?logo=googlebigquery&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-pandas%20%7C%20matplotlib-3776AB?logo=python&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-dashboard-669DF6?logo=looker&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/dashboard-Looker%20%2F%20Data%20Studio-669DF6)
 ![Data](https://img.shields.io/badge/data-Novo%20CAGED%202020--2026-2E7D32)
 
 A case study in the Google Data Analytics capstone format (Ask, Prepare, Process, Analyze, Share, Act),
