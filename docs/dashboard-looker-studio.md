@@ -2,12 +2,45 @@
 
 ## Status (2026-12-07)
 
-O painel já existe, privado, na conta do Marco:
-"Mercado de trabalho dev no Brasil (Novo CAGED 2020-2026)",
-https://datastudio.google.com/reporting/4ba90608-4f82-4325-b019-a18124387e0e
-(só abre para quem tem acesso; nada foi compartilhado).
+### Versão atual: layout responsivo
 
-O que foi montado (mais simples que o roteiro abaixo, em duas páginas):
+Painel principal, privado, na conta do Marco:
+"Mercado de trabalho dev no Brasil (Novo CAGED 2020-2026) - responsivo",
+https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045
+(só abre para quem tem acesso; nada foi compartilhado nem publicado).
+
+Feito em layout **responsivo** (seções que se reorganizam na tela), com tema próprio, cartões brancos
+com borda arredondada e títulos em negrito em todos os gráficos. Cada linha usa "Organização horizontal >
+Expandir", então os gráficos ocupam a largura toda e nenhuma tabela fica cortada.
+
+- **Salários** (fonte `dev_salario_anual`)
+  - Cabeçalho com título e subtítulo explicando os cartões.
+  - 4 cartões (salário mediano de admissão em 2025): SP R$ 7.500, PB R$ 3.562,
+    nível superior R$ 7.398 e técnico R$ 4.000 (os dois últimos = Brasil).
+  - Linha "Salário mediano de admissão por local (R$ nominais)".
+  - Colunas "Superior x técnico no Brasil (R$)".
+  - Tabela dinâmica com mapa de calor "Salário mediano de admissão por ano e local (R$)", sem centavos.
+  - Notas "O que os dados mostram" e "Como ler".
+  - Campos novos na fonte: `ocupacao` (rótulo do CBO) e salários em moeda BRL.
+- **Contratações** (fonte `dev_mov_mensal_uf`, gráficos copiados do painel antigo, com os mesmos filtros)
+  - Cabeçalho com título e subtítulo.
+  - Mapa "Admissões por UF (jan/2020 a abr/2026)" e série "Admissões e desligamentos por mês".
+  - Colunas "Saldo de vagas por ano (admissões − desligamentos)" e tabela
+    "Admissões e saldo por UF" (colunas UF, Admissões, % das admissões, Saldo).
+  - Notas "O que os dados mostram" e "Como ler", com os números do README.
+
+Conferido no modo de leitura em tela de 1920 px: nenhuma tabela ou texto cortado, valores iguais aos do
+README (cartões, tabela dinâmica, SP 354.469 / 51,25% / saldo 68.411).
+**Não conferido:** visualização no celular. A janela do Chrome não redimensionou e a incorporação
+(iframe) está desativada no relatório. Vale abrir o link no celular antes de divulgar.
+
+### Versão antiga (reserva)
+
+O primeiro painel, em formato livre, continua salvo como reserva:
+https://datastudio.google.com/reporting/4ba90608-4f82-4325-b019-a18124387e0e.
+Apagar ou não é decisão do Marco.
+
+O que foi montado nele (mais simples que o roteiro abaixo, em duas páginas):
 
 - **Salários** (fonte `dev_salario_anual`)
   - Linha do salário mediano por ano para SP, Sudeste, Brasil, Nordeste e PB (filtro: grupo core).
