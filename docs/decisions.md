@@ -46,8 +46,21 @@ so the most recent months are probably reserved for paid (BD Pro) access. This w
 | Values are **nominal R$** (not inflation-adjusted) | Keeps the project simple | Real growth is lower than nominal |
 
 Minimum wage values used (R$): 2020 1,045; 2021 1,100; 2022 1,212; 2023 1,320; 2024 1,412; 2025 1,518; 2026 1,621.
-**These were typed from memory of the federal decrees and not checked against an official source in this project.**
-For 2023, 1,320 is the value from May onwards. A small change to these values only moves the 0.5x floor and the 40x ceiling, which affects very few rows.
+Checked on 2026-12-07 against official federal acts (Planalto):
+
+| Year | R$ | Act | In force from |
+|---|---|---|---|
+| 2020 | 1,045 | [MP 919/2020](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/Mpv/mpv919.htm) (Lei 14.013/2020) | 1 Feb 2020 |
+| 2021 | 1,100 | [MP 1.021/2020](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/Mpv/mpv1021.htm) (Lei 14.158/2021) | 1 Jan 2021 |
+| 2022 | 1,212 | MP 1.091/2021, converted into [Lei 14.358/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14358.htm) | 1 Jan 2022 |
+| 2023 | 1,302 then 1,320 | [MP 1.143/2022](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Mpv/mpv1143.htm), then [MP 1.172/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Mpv/mpv1172.htm) | 1 Jan 2023 / 1 May 2023 |
+| 2024 | 1,412 | [Decreto 11.864/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11864.htm) | 1 Jan 2024 |
+| 2025 | 1,518 | [Decreto 12.342/2024](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D12342.htm) | 1 Jan 2025 |
+| 2026 | 1,621 | [Decreto 12.797/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm) | 1 Jan 2026 |
+
+The project uses one value per year: the one in force for most of the year. So January 2020 (before MP 919)
+and January to April 2023 (R$ 1,302) use a value about 1.4% higher than the one in force. This only moves the
+0.5x floor and the 40x ceiling slightly, which affects very few rows.
 
 ## Limitations that change how to read the findings
 
