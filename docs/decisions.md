@@ -59,7 +59,8 @@ Checked on 2026-12-07 against official federal acts (Planalto):
 | 2026 | 1,621 | [Decreto 12.797/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm) | 1 Jan 2026 |
 
 The project uses one value per year: the one in force for most of the year. So January 2020 (before MP 919)
-and January to April 2023 (R$ 1,302) use a value about 1.4% higher than the one in force. This only moves the
+and January to April 2023 use a slightly higher value than the one in force (for 2023, R$ 1,320 against
+R$ 1,302, or 1.4% more). This only moves the
 0.5x floor and the 40x ceiling slightly, which affects very few rows.
 
 ## Limitations that change how to read the findings
