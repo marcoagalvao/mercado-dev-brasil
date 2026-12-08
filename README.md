@@ -1,10 +1,35 @@
 # Software developer jobs in Brazil: pay and hiring, Northeast vs Southeast (2020–2026)
 
+![BigQuery](https://img.shields.io/badge/BigQuery-SQL-4285F4?logo=googlecloud&logoColor=white)
+![Python](https://img.shields.io/badge/Python-pandas%20%7C%20matplotlib-3776AB?logo=python&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-dashboard-669DF6?logo=looker&logoColor=white)
+![Data](https://img.shields.io/badge/data-Novo%20CAGED%202020--2026-2E7D32)
+
 A case study in the Google Data Analytics capstone format (Ask, Prepare, Process, Analyze, Share, Act),
 built with official Novo CAGED microdata in BigQuery (SQL), a small CSV extract and a Looker Studio dashboard.
 
-**Headline:** in 2025, a developer hired in São Paulo had a median starting salary of **R$ 7,500**.
-In Paraíba the median was **R$ 3,562**, less than half. The Northeast/Southeast pay ratio fell from **0.61 in 2020 to 0.52 in 2025**.
+**[Open the interactive dashboard](https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045)** · [Case summary in Portuguese](docs/case-portfolio.md) · [Cleaning decisions](docs/decisions.md)
+
+> **Headline:** in 2025, a developer hired in São Paulo had a median starting salary of **R$ 7,500**.
+> In Paraíba the median was **R$ 3,562**, less than half. The Northeast/Southeast pay ratio fell from **0.61 in 2020 to 0.52 in 2025**.
+
+![Median hiring salary by place, 2020–2025](docs/img/salario_mediano_local.png)
+
+![Net balance of developer jobs per year](docs/img/saldo_por_ano.png)
+
+<sub>Charts drawn by [`scripts/charts.py`](scripts/charts.py) from the extracts in [`data/`](data/). Nominal R$, CBO 2124-05 + 3171-10.</sub>
+
+**At a glance**
+
+| | |
+|---|---|
+| Question | How much do developers earn when hired, where, and how the Northeast compares with the Southeast |
+| Data | 297M rows of Novo CAGED (jan/2020 – apr/2026), filtered to 7 developer occupations (CBO) |
+| Tools | BigQuery Sandbox (SQL), Python (pandas, matplotlib), Looker Studio |
+| Output | 5 findings, a 2-page dashboard, reproducible SQL and scripts |
+
+**Contents:** [Ask](#1-ask) · [Prepare](#2-prepare) · [Process](#3-process) · [Analyze](#4-analyze) ·
+[Share](#5-share--key-findings) · [Act](#6-act) · [Repository layout](#repository-layout) · [Reproduce](#reproduce)
 
 ---
 
@@ -108,7 +133,7 @@ The regional gap measures where companies hire and what they pay locally, not wh
 **Dashboard:** built in Looker Studio (now Data Studio) from the two CSVs in `data/`, in a responsive layout with two pages:
 *Salários* (2025 KPI cards, median hiring salary by place and by CBO, year × place heatmap) and *Contratações*
 (map, monthly hires and separations, net balance by year, hires by state). Details in [`docs/dashboard-looker-studio.md`](docs/dashboard-looker-studio.md).
-_The report is private for now. Link: to be added after sharing._
+**Link:** https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045
 
 ## 6. Act
 
@@ -119,6 +144,16 @@ _The report is private for now. Link: to be added after sharing._
 - **For the analysis itself (next steps):** adjust salaries for inflation (IPCA), add PJ and remote-work sources,
   break hires down by sector (CNAE), sex and age, and refresh with months after April 2026 when they become available.
 
+## Repository layout
+
+```
+sql/        BigQuery queries: dictionary, profiling and the two extracts
+scripts/    run_query.py (byte-capped runner), findings.py (tables), charts.py (README charts)
+data/       the two CSV extracts the dashboard and scripts read
+results/    profiling outputs and findings_tables.md
+docs/       decisions, dashboard notes, BigQuery setup, case summary, charts (img/)
+```
+
 ## Reproduce
 
 ```powershell
@@ -128,6 +163,7 @@ $env:GCP_PROJECT = "your-sandbox-project-id"
 .\.venv\Scripts\python scripts/run_query.py sql/03_extract_monthly_uf.sql --out data/dev_mov_mensal_uf.csv
 .\.venv\Scripts\python scripts/run_query.py sql/04_salary_annual.sql --out data/dev_salario_anual.csv
 .\.venv\Scripts\python scripts/findings.py
+.\.venv\Scripts\python scripts/charts.py
 ```
 
 Sandbox setup: [`docs/setup-bigquery-sandbox.md`](docs/setup-bigquery-sandbox.md) (Portuguese).

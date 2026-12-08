@@ -34,6 +34,12 @@ README (cartões, tabela dinâmica, SP 354.469 / 51,25% / saldo 68.411).
 **Não conferido:** visualização no celular. A janela do Chrome não redimensionou e a incorporação
 (iframe) está desativada no relatório. Vale abrir o link no celular antes de divulgar.
 
+**Acesso público (07/12/2026):** o Marco compartilhou o relatório como público. Num navegador sem login,
+o relatório abriu com títulos e textos, mas todos os gráficos mostraram "Erro do sistema" e os cartões
+ficaram vazios. No mesmo navegador, um relatório público da galeria do Data Studio carregou normal.
+Falta conferir numa janela anônima ou no celular e, se o erro continuar, revisar o compartilhamento
+e as fontes de dados (CSV enviado, credenciais do proprietário).
+
 ### Versão antiga (reserva)
 
 O primeiro painel, em formato livre, continua salvo como reserva:

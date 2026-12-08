@@ -22,7 +22,7 @@ O dev da PB que trabalha remoto para uma empresa de SP aparece como SP.
 Ou seja, o número mostra quanto as empresas daqui pagam, e é por isso que tanta gente do Nordeste busca vaga remota.
 
 Fiz o estudo no formato do certificado Google Data Analytics, com SQL no BigQuery e painel no Looker Studio.
-Código, consultas e decisões de limpeza estão no repositório: [LINK REPO]
-Painel: [LINK PAINEL]
+Código, consultas e decisões de limpeza estão no repositório: https://github.com/marcoagalvao/mercado-dev-brasil
+Painel: https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045
 
 #dados #sql #bigquery #mercadodetrabalho #desenvolvimento #nordeste

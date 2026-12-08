@@ -1,6 +1,6 @@
 # Rascunho do case para o portfólio (PT e EN)
 
-> Rascunho. Não foi publicado. Antes de publicar, troque `[LINK PAINEL]` e `[LINK REPO]`.
+> Rascunho para LinkedIn/portfólio. Ainda não foi publicado.
 
 ---
 
@@ -34,7 +34,7 @@ no formato do certificado Google Data Analytics, com os microdados oficiais do N
 **Limitações que eu deixei explícitas.** O CAGED cobre só CLT, sem PJ, e registra a UF da empresa, não a do
 trabalhador. Por isso o dev remoto da PB contratado por empresa de SP conta como SP. A amostra da PB é pequena (318 a 840 admissões por ano).
 
-**Links.** Painel: [LINK PAINEL] · Código e SQL: [LINK REPO]
+**Links.** Painel: https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045 · Código e SQL: https://github.com/marcoagalvao/mercado-dev-brasil
 
 ---
 
@@ -69,4 +69,4 @@ Analytics capstone format using official Novo CAGED microdata.
 state, not the worker's. A remote developer in Paraíba hired by a São Paulo company counts as SP.
 The Paraíba sample is small (318 to 840 hires per year).
 
-**Links.** Dashboard: [DASHBOARD LINK] · Code and SQL: [REPO LINK]
+**Links.** Dashboard: https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045 · Code and SQL: https://github.com/marcoagalvao/mercado-dev-brasil

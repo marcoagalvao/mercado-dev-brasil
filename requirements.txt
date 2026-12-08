@@ -3,3 +3,4 @@ pydata-google-auth
 pandas
 db-dtypes
 tabulate
+matplotlib
