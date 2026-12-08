@@ -7,7 +7,7 @@
 A case study in the Google Data Analytics capstone format (Ask, Prepare, Process, Analyze, Share, Act),
 built with official Novo CAGED microdata in BigQuery (SQL), a small CSV extract and a Looker Studio dashboard.
 
-**[Open the interactive dashboard](https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045)** · [Case summary in Portuguese](docs/case-portfolio.md) · [Cleaning decisions](docs/decisions.md)
+**[Read the case study](https://www.marcogalvao.com.br/en/projects/mercado-dev-brasil)** · [Interactive dashboard](https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045) (may ask you to sign in to Google) · [Case summary in Portuguese](docs/case-portfolio.md) · [Cleaning decisions](docs/decisions.md)
 
 > **Headline:** in 2025, a developer hired in São Paulo had a median starting salary of **R$ 7,500**.
 > In Paraíba the median was **R$ 3,562**, less than half. The Northeast/Southeast pay ratio fell from **0.61 in 2020 to 0.52 in 2025**.
@@ -132,7 +132,7 @@ The regional gap measures where companies hire and what they pay locally, not wh
 **Dashboard:** built in Looker Studio (now Data Studio) from the two CSVs in `data/`, in a responsive layout with two pages:
 *Salários* (2025 KPI cards, median hiring salary by place and by CBO, year × place heatmap) and *Contratações*
 (map, monthly hires and separations, net balance by year, hires by state). Details in [`docs/dashboard-looker-studio.md`](docs/dashboard-looker-studio.md).
-**Link:** https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045
+**Link:** https://datastudio.google.com/reporting/ae381d09-905f-4c60-a5a4-c2bb4f675045 (may ask you to sign in to Google; the [case study](https://www.marcogalvao.com.br/en/projects/mercado-dev-brasil) shows the main charts without it)
 
 ## 6. Act
 
