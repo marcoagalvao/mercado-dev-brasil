@@ -1,8 +1,8 @@
 # Software developer jobs in Brazil: pay and hiring, Northeast vs Southeast (2020–2026)
 
-![BigQuery](https://img.shields.io/badge/BigQuery-SQL-4285F4?logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-SQL-4285F4)
 ![Python](https://img.shields.io/badge/Python-pandas%20%7C%20matplotlib-3776AB?logo=python&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-dashboard-669DF6?logo=looker&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-dashboard-669DF6)
 ![Data](https://img.shields.io/badge/data-Novo%20CAGED%202020--2026-2E7D32)
 
 A case study in the Google Data Analytics capstone format (Ask, Prepare, Process, Analyze, Share, Act),
